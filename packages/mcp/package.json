@@ -1,5 +1,5 @@
 {
-  "name": "@upstash/context7-mcp",
+  "name": "@iflow-mcp/upstash-context7",
   "version": "2.1.1",
   "mcpName": "io.github.upstash/context7",
   "description": "MCP server for Context7",
@@ -33,7 +33,7 @@
   "license": "MIT",
   "type": "module",
   "bin": {
-    "context7-mcp": "dist/index.js"
+    "iflow-mcp-upstash-context7": "dist/index.js"
   },
   "files": [
     "dist",
